@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gold & Silver Trading</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>📊 Gold & Silver Trading Dashboard</h1>
+        <p id="status">Live Market</p>
+      <nav class="navbar">
+  <div class="logo">PREMIUM METAL TRADE</div>
+
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#prices">Live Prices</a></li>
+    <li><a href="#charts">Charts</a></li>
+    <li><a href="#predictions">Predictions</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  
+</nav>
+  <section id="home">
+  <h1>Trade with confidence and trust</h1>
+  <section id="metals">
+  <h2>Precious Metals</h2>
+
+  <div class="metal-container">
+
+    <div class="metal-box">
+      <img src="gold bar 1.jpg" alt="Gold Bars">
+      <h3>24K Gold</h3>
+    </div>
+
+    <div class="metal-box">
+      <img src="bank vault.jpg" alt="Bank Vault">
+      <h3>22K Gold</h3>
+    </div>
+
+    <div class="metal-box">
+      <img src="silver bar.jpg" alt="Silver Bars">
+      <h3>Silver</h3>
+    </div>
+    
+
+  </div>
+  <section class="cards">
+    <div class="card">
+        <h3>Gold 24K</h3>
+        <p id="gold24">₹14,500-₹16,200</p>
+        <span id="goldChange" class="up">+0.5%</span>
+    </div>
+
+    <div class="card">
+        <h3>Gold 22K</h3>
+        <p id="gold22">₹12,500-₹14,000</p>
+        <span id="gold22Change" class="down">-0.2%</span>
+    </div>
+
+    <div class="card">
+        <h3>Silver</h3>
+        <p id="silverCard">₹230-₹300</p>
+        <span id="silverChange" class="up">+1.2%</span>
+    </div>
+    <p></p>
+</section>
+</section>
+
+</section>
+
+<section id="prices">
+  <h2>Live Prices</h2>
+  <div class="container">
+
+        <div class="card gold">
+            <h2>Gold</h2>
+            <p>1g: ₹ <span id="gold1g">Loading...</span></p>
+            <p>10g: ₹ <span id="gold10g">Loading...</span></p>
+        </div>
+
+        <div class="card silver">
+            <h2>Silver</h2>
+            <p>1g: ₹ <span id="silver1g">Loading...</span></p>
+            <p>10g: ₹ <span id="silver10g">Loading...</span></p>
+        </div>
+</section>
+<section id="charts">
+    <h2>Charts</h2>
+ <div class="chart-container">
+  <div class="chart-controls">
+  <button onclick="loadData('1d')">1D</button>
+  <button onclick="loadData('7d')">7D</button>
+  <button onclick="loadData('1m')">1M</button>
+</div>
+    <canvas id="priceChart"></canvas>
+</div>   
+</section>
+
+<section id="predictions">
+  <h2>Trading Predictions</h2>
+  <!-- TRUST NUMBERS -->
+<section class="trust">
+    <div>
+        <h2>₹10Cr+</h2>
+        <p>Volume</p>
+    </div>
+    <div>
+        <h2>50K+</h2>
+        <p>Users</p>
+    </div>
+    <div>
+        <h2>99.9%</h2>
+        <p>Secure</p>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>START TRADING NOW</h2>
+    <button>Open Account</button>
+</section>
+</section>
+
+<section id="about">
+  <h2>About Gold & Silver Market</h2>
+
+  <p>
+    Gold and silver prices fluctuate based on various global economic factors. 
+    These precious metals are considered safe-haven assets, especially during times of uncertainty.
+  </p>
+
+  <h3>Factors Affecting Gold Prices:</h3>
+  <ul>
+    <li><strong>Inflation:</strong> When inflation rises, gold prices usually increase.</li>
+    <li><strong>Interest Rates:</strong> Higher interest rates can reduce gold demand.</li>
+    <li><strong>US Dollar Strength:</strong> A weaker dollar often leads to higher gold prices.</li>
+    <li><strong>Global Uncertainty:</strong> Wars or economic crises increase demand for gold.</li>
+    <li><strong>Demand & Supply:</strong> Jewelry demand and mining production also impact prices.</li>
+  </ul>
+
+  <h3>Silver Price Movement:</h3>
+  <p>
+    Silver prices are influenced by both industrial demand and investment trends. 
+    It is widely used in electronics, solar panels, and manufacturing industries.
+  </p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+
+  <div class="contact-container">
+
+    <!-- Developer Info -->
+    <div class="contact-info">
+      <h3>Developers Details</h3>
+      <p><strong>Name:</strong> Vivek/Tinu/Prateek/Raman/Dheeraj</p>
+      <p><strong>Email:</strong>email</p>
+    </div>
+
+    <!-- Feedback Form -->
+    <div class="contact-form">
+      <h3>Send Feedback</h3>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Feedback" rows="5" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+    </header>
+
+    
+       
+
+    </div>
+  
+    <script src="script.js"></script>
+    <script>
+document.querySelector("form").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("Thank you for your feedback!");
+});
+</script>
+</body>
+</html>
